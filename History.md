@@ -1,3 +1,7 @@
+# 22.11.2025
+- Created class TBytes
+# 21.11.2025
+- Created class TList
 # 21.11.2025
 - Created some core functions for convert from/to numbers to string
 - Created class TString
