@@ -1,4 +1,6 @@
 # 25.11.2025
+- Created class TMemoryStream
+- Created class TStream
 - Created class TDateTime
 # 22.11.2025
 - Created class TBytes
