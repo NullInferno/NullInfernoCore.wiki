@@ -1,4 +1,6 @@
 # 25.11.2025
+- Created class TBinaryWriter
+- Created class TBinaryReader
 - Created class TMemoryStream
 - Created class TStream
 - Created class TDateTime
