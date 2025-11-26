@@ -1,3 +1,5 @@
+# 26.11.2025
+- Created class TParamsList
 # 25.11.2025
 - Created class TBinaryWriter
 - Created class TBinaryReader
