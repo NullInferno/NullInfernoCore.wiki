@@ -1,3 +1,6 @@
+# 27.11.2025
+- Created class TStringList
+- Created class TCommandLineParser
 # 26.11.2025
 - Created class TParamsList
 # 25.11.2025
